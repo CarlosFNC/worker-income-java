@@ -90,3 +90,19 @@ Income for: 08/2018: 3000.00
 📌 Objetivo
 
 Este projeto faz parte da minha jornada de aprendizado em desenvolvimento de software, com foco em Java e boas práticas de programação.
+
+## 📷 Preview
+
+![Preview do projeto](./assets/preview.png)
+
+👨‍💻 Autor
+
+Carlos Pereira
+
+🔗 GitHub: https://github.com/CarlosFNC
+
+🔗 LinkedIn: https://www.linkedin.com/in/carlos-eduardo7/
+
+📣 Observações
+
+Este é um projeto de estudo e está em constante evolução conforme avanço nos meus estudos em desenvolvimento back-end.
